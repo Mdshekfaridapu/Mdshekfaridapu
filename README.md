@@ -1,9 +1,4 @@
-# Mdshekfaridapu
 
-
-
-
-Hey, I'm SHEK FARID APU
 
 # Hi, I'm a student
 
